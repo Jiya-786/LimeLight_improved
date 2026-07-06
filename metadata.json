@@ -1,0 +1,8 @@
+{
+  "name": "Remix: LimeLight",
+  "description": "AI-powered teleprompter and emcee assistant app for live event hosts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
